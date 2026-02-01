@@ -13,3 +13,6 @@ How Does an Agent Let a Model Use Tools?
 2. if the model decides to call a tool, it will returns a *structured tool call* data field in response
 3. The agent runtime will executes the actual function body
 4. The agent will send back the function exec result to model, to continue the conversation
+
+## openclaw
+“LLM 想做的事情，如何安全地在本地执行？”
