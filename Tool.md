@@ -19,6 +19,7 @@ Personal AI Assistant run on your own devices
 - a local automation executor
 - > LLM 想做的事情，如何安全地在本地执行？
 - [source](https://github.com/openclaw/openclaw)
+- [web](https://openclaw.ai/)
 
 History
 - created at 2025 as Clawdbot
