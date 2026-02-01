@@ -15,4 +15,5 @@ How Does an Agent Let a Model Use Tools?
 4. The agent will send back the function exec result to model, to continue the conversation
 
 ## openclaw
-“LLM 想做的事情，如何安全地在本地执行？”
+> LLM 想做的事情，如何安全地在本地执行？
+local automation executor
