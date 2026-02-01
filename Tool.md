@@ -20,7 +20,7 @@ Personal AI Assistant run on your own devices
 - > LLM 想做的事情，如何安全地在本地执行？
 - [source](https://github.com/openclaw/openclaw)
 - [web](https://openclaw.ai/)
-
+  - [clawhub](https://www.clawhub.ai/)
 History
 - created at 2025 as Clawdbot
 - renamed to Moltbot at Jan 2026
@@ -30,5 +30,4 @@ History
 Blogs
 - [The Lobster Takeover: Why Developers Are Buying Mac Minis to Run Their Own AI Agents](https://www.starryhope.com/minipcs/clawdbot-mac-mini-ai-agent-trend/)
 - [Clawdbot is a viral AI assistant: What it is, how to try it](https://mashable.com/article/what-is-clawdbot-how-to-try)
-
 
