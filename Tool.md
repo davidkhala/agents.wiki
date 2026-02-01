@@ -25,5 +25,5 @@ History
 - created at 2025 as Clawdbot
 - renamed to Moltbot at Jan 2026
 - renamed to openclaw at Jan 2026 again
-
+- [News: The Lobster Takeover: Why Developers Are Buying Mac Minis to Run Their Own AI Agents](https://www.starryhope.com/minipcs/clawdbot-mac-mini-ai-agent-trend/)
 
