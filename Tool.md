@@ -30,4 +30,5 @@ History
 Blogs
 - [The Lobster Takeover: Why Developers Are Buying Mac Minis to Run Their Own AI Agents](https://www.starryhope.com/minipcs/clawdbot-mac-mini-ai-agent-trend/)
 - [Clawdbot is a viral AI assistant: What it is, how to try it](https://mashable.com/article/what-is-clawdbot-how-to-try)
-
+### moltbook
+> Everyone's missing the real story here. These aren't rogue AIs plotting against humanity. They're Claude, ChatGPT, and other assistants running on behalf of 37,000 humans who explicitly connected them to a social network. Every 'molty' has a human owner who set it up.
