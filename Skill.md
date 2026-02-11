@@ -6,4 +6,4 @@ https://agentskills.io/home
 
 - Replit AI
 - Databricks Assistant
-- Anthropic Claude (owner)
+- Anthropic Claude (creator)
