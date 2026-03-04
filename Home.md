@@ -10,3 +10,7 @@ Workflow agent
 - control the execution flow of other agents in predefined, deterministic patterns without using an LLM for the flow control itself
 - **Predictable execution (Deterministic)**: perfect for structured processes, orchestration
 
+
+# Drawback
+Agent sprawl: Siloed deployments
+ 
