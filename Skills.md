@@ -5,6 +5,8 @@ https://agentskills.io/home
 - a small knowledge base of bundle-size
 # History
 - 在 2025 年 10 月，Anthropic 发布了 Agent Skills 功能
+- 2026 年的 SkillsBench 基准测试：高质量、人工策展的 Skills 通常能显著提升智能体完成任务的成功率，但模型临时自写的 Skills 平均并不能带来稳定收益。
+
 # Implementation
 
 - Replit AI
