@@ -1,5 +1,6 @@
 https://agentskills.io/home
 > A simple, open format for giving agents new capabilities and expertise.
+- > Skills are folders that include instructions, scripts, and resources that Claude can load when needed.
 - Standard Operating Procedure (SOP, Workflow) + Tool + context + Examples + Resources (glossary, template, policy.pdf) + Rules
 - a small knowledge base of bundle-size
 # History
