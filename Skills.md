@@ -12,3 +12,6 @@ https://agentskills.io/home
 - Replit AI
 - Databricks Assistant
 - Anthropic Claude (creator)
+
+# Ref
+https://yeasy.gitbook.io/claude_guide/di-san-bu-fen-jin-jie-pian/06_skills/6.1_intro
