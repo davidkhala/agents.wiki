@@ -5,8 +5,15 @@
 https://roocodeinc.github.io/Roo-Code/
 
 
-# ZooCode
+# Fork of Roo Code
+
+## ZooCode
 Fork of Roo Code
 - [source](https://github.com/Zoo-Code-Org/Zoo-Code/)
+
+
+## Kilo
+https://kilo.ai/
+
 
 # [Roomote](https://roomote.dev/)
