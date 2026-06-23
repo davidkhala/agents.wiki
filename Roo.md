@@ -2,7 +2,7 @@
 > The Roo Code Extension was shut down on May 15th (2026). 
 - > If you're looking for an alternative, check out ZooCode
 
-https://roocodeinc.github.io/
+https://roocodeinc.github.io/Roo-Code/
 
 
 # ZooCode
