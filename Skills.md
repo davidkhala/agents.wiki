@@ -5,7 +5,7 @@ https://agentskills.io/home
 - a small knowledge base of bundle-size
 
 > But when a prompt is reused for recurring tasks, combined with rules or constraints, or connected to tools and data sources, it begins to function more like an AI skill: a structured workflow that can produce repeatable outcomes. ---- IBM
-
+- > AI skills should be treated as production software artifacts
 
 # History
 - 在 2025 年 10 月，Anthropic 发布了 Agent Skills 功能
