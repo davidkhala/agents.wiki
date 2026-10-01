@@ -8,3 +8,7 @@
 - [smolagents](https://github.com/huggingface/smolagents)
 - CrewAI
 - [opencode](https://github.com/davidkhala/AI/tree/main/opencode)
+
+Workflow agent
+- dify
+- langflow
