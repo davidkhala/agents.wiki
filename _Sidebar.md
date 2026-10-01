@@ -9,6 +9,6 @@
 - CrewAI
 - [opencode](https://github.com/davidkhala/AI/tree/main/opencode)
 
-Workflow agent
-- dify
+# Workflow agent
+- [dify](https://github.com/davidkhala/AI/wiki/LangGenius#dify)
 - langflow
