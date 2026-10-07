@@ -15,5 +15,6 @@ Workflow agent
 # Drawback
 Agent sprawl: Siloed deployments
 - tool overload: 使用了太多不同的软件工具, 工具之间不整合、不兼容。这里的tool，不是指Agent tool，而是Agent本身
+- Solution: A2A protocol
 
  
